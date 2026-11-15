@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulBuild": "2026-10-19T09:15:36.322Z",
-  "datasetVersion": "snapshot-2026-10-19",
-  "manifestSha256": "9ca77aa48f62b4645307825065ea173348982d0ec4144c8afe30d8518fe82e6f",
+  "lastSuccessfulBuild": "2026-11-15T11:25:05.456Z",
+  "datasetVersion": "snapshot-2026-11-15",
+  "manifestSha256": "9c401ea42c44b534aa7589ac4d7609d2c52d0e09730e2fe36d3e70f2aac7c4c0",
   "scope": {
     "type": "global"
   },
   "collections": {
     "airspaces": {
-      "sourceCount": 34424,
-      "count": 34424,
-      "packCount": 1047
+      "sourceCount": 34897,
+      "count": 34897,
+      "packCount": 1068
     },
     "airports": {
-      "sourceCount": 46801,
-      "count": 46801,
+      "sourceCount": 46833,
+      "count": 46833,
       "packCount": 1473
     },
     "navaids": {
-      "sourceCount": 5120,
-      "count": 5120,
+      "sourceCount": 5131,
+      "count": 5131,
       "packCount": 870
     },
     "reportingPoints": {
-      "sourceCount": 6120,
-      "count": 6120,
+      "sourceCount": 6122,
+      "count": 6122,
       "packCount": 211
     }
   }
